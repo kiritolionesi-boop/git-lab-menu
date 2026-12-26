@@ -15,3 +15,7 @@ function displayMenu() {
 }
 
 displayMenu();
+
+function subtraction(a, b) {
+  return a - b;
+}
