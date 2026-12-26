@@ -15,3 +15,7 @@ function displayMenu() {
 }
 
 displayMenu();
+
+function division(a, b) {
+  return b !== 0 ? a / b : 'Ошибка: на ноль делить нельзя';
+}
