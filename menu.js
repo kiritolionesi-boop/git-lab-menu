@@ -15,3 +15,10 @@ function displayMenu() {
 }
 
 displayMenu();
+
+let firstNum = 0, secondNum = 0;
+function enterNumbers(a, b) {
+  firstNum = a;
+  secondNum = b;
+}
+
