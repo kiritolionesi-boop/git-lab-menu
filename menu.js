@@ -16,6 +16,32 @@ function displayMenu() {
 
 displayMenu();
 
+
 function division(a, b) {
   return b !== 0 ? a / b : 'Ошибка: на ноль делить нельзя';
 }
+
+
+function subtraction(a, b) {
+  return a - b;
+}
+
+
+function addition(a, b) {
+  return a + b;
+}
+
+
+let firstNum = 0, secondNum = 0;
+function enterNumbers(a, b) {
+  firstNum = a;
+  secondNum = b;
+}
+
+
+function power(a, b) {
+  return Math.pow(a, b);
+}
+
+
+
