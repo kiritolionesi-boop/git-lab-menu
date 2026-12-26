@@ -15,3 +15,7 @@ function displayMenu() {
 }
 
 displayMenu();
+
+function addition(a, b) {
+  return a + b;
+}
